@@ -6,7 +6,7 @@ import org.mapstruct.Mapping;
 import org.mapstruct.ReportingPolicy;
 import org.springframework.stereotype.Component;
 import ru.loans.loan_request_service.dto.LoanRequestDto;
-import ru.loans.loan_request_service.model.LoanRequest;
+import ru.loans.loan_request_service.model.loanrequest.LoanRequest;
 
 @Component
 @Mapper(componentModel = "spring", unmappedTargetPolicy = ReportingPolicy.IGNORE)

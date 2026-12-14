@@ -6,7 +6,7 @@ import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 import org.springframework.boot.test.context.SpringBootTest;
-import ru.loans.loan_request_service.model.LoanRequest;
+import ru.loans.loan_request_service.model.loanrequest.LoanRequest;
 import ru.loans.loan_request_service.repository.LoanRequestRepository;
 
 import static org.junit.jupiter.api.Assertions.*;

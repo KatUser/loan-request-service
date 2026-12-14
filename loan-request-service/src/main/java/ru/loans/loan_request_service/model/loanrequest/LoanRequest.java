@@ -1,8 +1,9 @@
-package ru.loans.loan_request_service.model;
+package ru.loans.loan_request_service.model.loanrequest;
 
 import lombok.*;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.relational.core.mapping.Table;
+import ru.loans.loan_request_service.model.terms.Terms;
 
 @Builder
 @Getter

@@ -1,4 +1,4 @@
-package ru.loans.loan_request_service.model;
+package ru.loans.loan_request_service.model.terms;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;

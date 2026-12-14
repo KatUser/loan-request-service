@@ -3,7 +3,7 @@ package ru.loans.loan_request_service.repository;
 import lombok.AllArgsConstructor;
 import org.springframework.jdbc.core.namedparam.MapSqlParameterSource;
 import org.springframework.stereotype.Repository;
-import ru.loans.loan_request_service.model.LoanRequest;
+import ru.loans.loan_request_service.model.loanrequest.LoanRequest;
 
 import org.springframework.jdbc.core.namedparam.NamedParameterJdbcTemplate;
 

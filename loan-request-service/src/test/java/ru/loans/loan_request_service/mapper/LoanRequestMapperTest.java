@@ -7,8 +7,8 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import ru.loans.loan_request_service.dto.LoanRequestDto;
 import ru.loans.loan_request_service.dto.TermsDto;
-import ru.loans.loan_request_service.model.LoanRequest;
-import ru.loans.loan_request_service.model.Terms;
+import ru.loans.loan_request_service.model.loanrequest.LoanRequest;
+import ru.loans.loan_request_service.model.terms.Terms;
 import static org.assertj.core.api.Assertions.assertThat;
 
 

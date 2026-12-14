@@ -5,9 +5,9 @@ import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.testcontainers.context.ImportTestcontainers;
-import ru.loans.loan_request_service.model.LoanRequest;
-import ru.loans.loan_request_service.model.LoanRequestStatus;
-import ru.loans.loan_request_service.model.Terms;
+import ru.loans.loan_request_service.model.loanrequest.LoanRequest;
+import ru.loans.loan_request_service.model.loanrequest.LoanRequestStatus;
+import ru.loans.loan_request_service.model.terms.Terms;
 
 import static org.junit.jupiter.api.Assertions.*;
 
